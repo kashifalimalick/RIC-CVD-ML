@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.xlsx
+*.xls
+*.csv
+*.rar
+*.zip
+outputs/
+data/
+*.pdf
+*.pptx
